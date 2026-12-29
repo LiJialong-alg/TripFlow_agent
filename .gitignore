@@ -1,0 +1,20 @@
+# 本地配置含 API 密钥和数据库密码，不能提交到 Git。
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+*.sql.gz
+*.dump
+*.tar.gz
+*.zip
+*.local
+.idea/
+.vscode/
+.pytest_cache/
+logs/
+.venv/
+__pycache__/

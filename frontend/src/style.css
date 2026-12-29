@@ -1,0 +1,116 @@
+@import "./chat.css";
+:root {
+ font:14px "Segoe UI","Noto Sans SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+ color:#1a2a36; --green:#007e6b; --muted:#74818c; --line:#e5eaed; --panel:#f6f8f9;
+ -webkit-font-smoothing:antialiased;
+}
+* { box-sizing:border-box }
+body,h1,p,h3 { margin:0 }
+button,input,textarea {font:inherit;color:inherit;border:0;background:transparent}
+button {padding:0;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .16s,color .16s,border-color .16s,box-shadow .16s,transform .16s}
+button:disabled {cursor:default}
+button:focus-visible,summary:focus-visible {outline:2px solid #32b7a1;outline-offset:3px}
+svg.lucide {width:18px;height:18px;stroke-width:1.8;flex-shrink:0}
+small {font-size:12px;color:var(--muted);font-weight:400}
+.spacer {flex:1}
+.shell {display:flex;height:100dvh;overflow:hidden}
+@media(min-width:901px){.mobile,.collapsed aside{display:none!important}}
+aside {width:clamp(228px,18.4vw,274px);background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;flex-shrink:0;padding:0 17px}
+.brand {display:flex;align-items:center;gap:10px;padding:0 10px;height:86px;flex:none;font-size:25px;font-weight:700;letter-spacing:-.95px;color:#172d35}
+.brand img {width:34px}
+.brand button {margin-left:auto}
+.nav {overflow:auto;scrollbar-width:thin;flex:1;padding:2px}
+.new,.navitem {width:100%;gap:12px;border-radius:10px;padding:0 14px;height:44px;justify-content:flex-start;text-align:left}
+.new {background:var(--green);color:white;font-weight:600;margin-bottom:14px;box-shadow:0 2px 4px #00534311}
+.new:hover,.submit:not(:disabled):hover {background:#006a59}
+.new span {font-size:19px;margin-left:auto;font-weight:400;opacity:.9}
+.navitem {color:#3e4b56;margin-bottom:2px}
+.navitem:hover,.profile:hover,.icon:hover {background:#e9eff0;color:#143c39}
+.navitem.active {background:#e0f2ed;color:#006e5c}
+kbd {margin-left:auto;padding:2px 5px;background:#fff9;border:1px solid #dfe5e8;border-radius:5px;color:#86919c;font:11px "Segoe UI",sans-serif}
+.line {background:#e4e9eb;height:1px;margin:18px 10px 21px}
+.caption {color:#7a8792;font-size:12px;font-weight:500;padding:0 12px;display:flex;align-items:center;margin:0 0 10px;gap:7px}
+.num {font-size:11px;font-weight:600;background:#e7edef;border-radius:5px;text-align:center;min-width:17px;line-height:17px}
+.bot {height:45px;padding-left:11px;gap:11px}
+.mini {width:29px;height:29px;display:grid;place-items:center;border-radius:8px}
+.mini svg {width:17px;height:17px}
+.purple {background:#ece9fd;color:#7562bf}
+.blue {background:#e1edfc;color:#3476c6}
+.orange {background:#ffedda;color:#bc6d1e}
+.dot {display:inline-block;width:7px;height:7px;background:#b8c3ca;border-radius:50%;flex:none}
+.dot.on {background:#18ac80}
+.bot .dot {margin-left:auto}
+.thread {font-size:13px;padding-left:12px;height:40px}
+.thread span,.pageTitle {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.thread svg {width:16px;color:#85949d}
+.emptyNav {margin:16px 12px;color:#8e9ba5;font-size:13px}
+.profile {margin:13px 0 18px;border-top:1px solid #e4e9eb;padding:18px 10px 6px;text-align:left;gap:11px;justify-content:flex-start}
+.avatar {width:37px;height:37px;border-radius:50%;background:#d8ebe8;display:grid;place-items:center;color:#297669}
+.profile b {font-size:14px;font-weight:600}
+.profile small {display:block;margin-top:3px}
+.profile > svg {margin-left:auto;color:#64747f}
+main {display:flex;flex:1;min-width:0;flex-direction:column;background:white}
+header {height:65px;padding:0 30px;display:flex;align-items:center;flex-shrink:0;gap:13px;border-bottom:1px solid #edf0f1;color:#67747f}
+.icon {color:#66727e;border-radius:8px;width:32px;height:32px;flex-shrink:0}
+.icon svg {width:19px;height:19px}
+.vline {display:block;width:1px;height:18px;background:#e4e8ea}
+.crumb {font-size:13px;flex-shrink:0}
+.crumb:hover,.examples button:hover,.link {color:var(--green)}
+header .chev {width:14px;color:#adb4bb}
+.pageTitle {font-size:14px;font-weight:600;color:#24323d;max-width:50%}
+.status {font-size:12px;color:#5e6c74;gap:8px;white-space:nowrap;padding:8px 4px}
+.status .on {box-shadow:0 0 0 3px #dff6ee}
+.scroll {flex:1;min-height:0;display:flex;flex-direction:column;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#d2dddd transparent}
+.wrap {width:min(920px,calc(100% - 108px));margin-inline:auto}
+.hero {position:relative;flex:none;height:clamp(215px,29vh,328px);display:flex;align-items:end;isolation:isolate}
+.art {position:absolute;width:73%;z-index:-1;height:94%;right:-2%;bottom:-24px;background:url('./assets/journey.svg') bottom right/contain no-repeat;mask-image:linear-gradient(to right,transparent 13%,#000 48%,#000 91%,transparent)}
+.welcome {padding:0 0 37px 2px}
+.eyebrow {display:flex;gap:7px;align-items:center;font-size:12px;font-weight:700;color:#008674;letter-spacing:2px}
+.eyebrow svg {width:17px;stroke-width:2}
+h1 {font-size:clamp(31px,2.8vw,42px);font-weight:650;line-height:1.35;letter-spacing:-1.5px;margin:12px 0 12px -1px;color:#182c36}
+h1 span {color:var(--green)}
+.welcome p {color:#647683;font-size:15px;line-height:1.8;max-width:410px}
+.composeOuter {position:relative;flex:none}
+.composer {padding:20px 19px 16px 23px;border-radius:21px;border:1.5px solid #9ed5c8;background:white;box-shadow:0 0 0 4px #eff9f6,0 10px 29px #17574e0f;transition:box-shadow .2s,border-color .2s}
+.composer:focus-within {border-color:#35a28d;box-shadow:0 0 0 4px #ddf5ef,0 10px 28px #15574c12}
+textarea {outline:0;width:100%;display:block;font-size:16px;line-height:1.65;padding:0;min-height:63px;max-height:150px;resize:none;margin-bottom:11px}
+textarea::placeholder {color:#909ca6}
+.tools {display:flex;align-items:center;gap:13px}
+.routing {color:#147865;background:#edf8f5;border:1px solid #e2f4ee;padding:0 11px;height:34px;border-radius:9px;font-size:13px;font-weight:500;gap:7px}
+.routing:hover {background:#ddf4ee}
+.routing svg {width:16px;height:16px}
+.routing svg:last-child {width:13px}
+.submit {width:40px;height:40px;border-radius:13px;color:white;background:var(--green)}
+.submit svg {width:22px;height:22px;stroke-width:2.2}
+.keyhint {font-size:12px;color:#8b98a3}
+.date {position:relative}
+.date input {position:absolute;inset:0;width:100%;opacity:0;pointer-events:none}
+.popoverHost {position:relative}
+.popover {width:235px;position:absolute;z-index:8;left:0;top:calc(100% + 8px);background:white;border:1px solid var(--line);box-shadow:0 8px 30px #1b3d4921;border-radius:14px;padding:7px}
+.popover button {justify-content:flex-start;text-align:left;gap:12px;width:100%;padding:11px;border-radius:8px}
+.popover small,.result small {display:block;margin-top:4px}
+.popover button:hover,.result:hover {background:var(--panel)}
+.popover svg {color:var(--green)}
+.popover svg:nth-child(3) {margin-left:auto}
+.sectionTitle {display:flex;justify-content:space-between;align-items:center;margin:37px 0 16px;font-size:16px;font-weight:600}
+.scenarios {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.scenario {position:relative;align-items:flex-start;flex-direction:column;padding:17px 18px 18px;border:1px solid #e3e9eb;border-radius:15px;background:linear-gradient(136deg,#f9fcfb,#fff 75%);box-shadow:0 2px 4px #35485804;text-align:left}
+.scenario:nth-child(2) {background:linear-gradient(136deg,#faf9ff,#fff 75%)}
+.scenario:nth-child(3) {background:linear-gradient(136deg,#f6faff,#fff 75%)}
+.scenario:nth-child(4) {background:linear-gradient(136deg,#fffbf5,#fff 75%)}
+.scenario:hover {transform:translateY(-3px);border-color:#9acfc2;box-shadow:0 7px 15px #22493f0c}
+.scenario .lucide {position:absolute;top:17px;right:16px;color:#a3afb6;width:16px}
+.scenario:hover .lucide {color:var(--green)}
+.picture {width:49px;height:43px;margin:0 0 11px -3px}
+.scenario b {font-size:15px;font-weight:600}
+.scenario span {color:var(--muted);font-size:13px;margin-top:6px}
+.examples {margin:32px 0 10px}
+.examples button {color:#6e7e88;font-size:13px;gap:6px;font-weight:400;padding:4px 0 4px 8px}
+.examples svg {width:14px;height:14px}
+.questions button {width:100%;padding:13px 2px;color:#455662;font-size:14px;border-bottom:1px solid #eef1f2;gap:12px;text-align:left;justify-content:flex-start}
+.questions button:hover {color:var(--green);background:#f7fbfa}
+.questions button svg {width:16px;height:16px;color:#83959f}
+.questions button svg:last-child {margin-left:auto;color:#95a3ad}
+.questions button:last-child {border:0}
+.foot {text-align:center;color:#929fa7;line-height:1.6;font-size:12px;padding:15px 8px}
+.welcomeFoot {margin-top:auto;padding-top:32px}

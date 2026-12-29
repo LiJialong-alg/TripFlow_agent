@@ -1,0 +1,54 @@
+/* 对话页将编辑器停靠在下方，执行计划可独立展开。 */
+.chatting .dock {position:sticky;bottom:0;background:linear-gradient(#ffffff00,white 20px);padding-top:26px;margin-top:auto}
+.dock .popover {bottom:calc(100% + 8px);top:auto}
+.dock .composer {padding-block:14px}
+.dock textarea {min-height:36px}
+.messages {padding-top:34px}
+article {margin:0 0 34px;scroll-margin-top:20px}
+.userText {margin-left:auto;max-width:82%;width:fit-content;background:#e8f6f1;border-radius:16px 16px 4px 16px;padding:13px 18px;line-height:1.8;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.speaker {display:flex;gap:8px;align-items:center;margin:22px 0 12px;font-size:17px;font-weight:650}
+.speaker img {width:27px}
+.speaker small {font-weight:400}
+.plan {border:1px solid #e4ebeb;background:#f8fbfa;border-radius:13px;margin:12px 0 18px;color:#386458}
+.plan summary {display:flex;align-items:center;gap:10px;padding:13px 16px;list-style:none;cursor:pointer;font-size:14px;font-weight:600}
+.plan summary span {font-size:12px;color:#578578;font-weight:500}
+.plan summary svg:last-child {margin-left:auto;transition:transform .15s}
+.plan[open] summary svg:last-child {transform:rotate(180deg)}
+.plan section {display:flex;gap:10px;align-items:flex-start;padding:10px 16px 14px;font-size:13px;color:#526570;line-height:1.65}
+.plan section p {color:#657983;margin-top:2px}
+.plan .completed svg,.plan .running svg {color:var(--green)}
+.plan .failed svg,.plan .input_required svg {color:#c88623}
+.thinking,.actions,.actions button {display:flex;align-items:center;gap:8px;font-size:13px;color:#647985}
+.thinking {color:#247766}
+.actions {gap:16px;margin-top:12px}
+.actions button:hover {color:var(--green)}
+.actions button svg {width:15px;height:15px}
+.answer {font-size:15px;line-height:1.95;color:#283b45;overflow-wrap:anywhere}
+.answer p {margin-bottom:.65em}
+.answer h1,.answer h2,.answer h3,.answer h4 {margin:18px 0 6px;font-size:16px;font-weight:650;letter-spacing:0;color:#146c5e}
+.answer ul,.answer ol {padding-left:22px;margin:6px 0 12px}
+.answer li {margin-bottom:4px}
+.answer li::marker,.answer strong {color:#076e5c;font-weight:600}
+.answer table {display:block;overflow:auto;border-spacing:0;margin:10px 0 20px;max-width:100%;font-size:14px}
+.answer th,.answer td {padding:8px 14px;text-align:left;border-bottom:1px solid #e6ecec;min-width:90px}
+.answer th {background:#eff7f5}
+.answer pre {overflow:auto}
+.answer hr {border:0;border-top:1px solid var(--line);margin-block:18px}
+.messages .jump {position:sticky;bottom:190px;background:white;margin:auto;box-shadow:0 2px 12px #254d4822;border:1px solid var(--line);border-radius:50%;z-index:1}
+.spin {animation:rotate 1s linear infinite}
+@keyframes rotate{to{transform:rotate(360deg)}}
+.veil {position:fixed;inset:0;background:#14242f42;display:grid;place-items:center;z-index:20;backdrop-filter:blur(3px)}
+.dialog {width:min(490px,calc(100% - 36px));max-height:78dvh;overflow:auto;background:white;border-radius:20px;box-shadow:0 14px 80px #12323522;padding:24px}
+.dialogTitle {display:flex;align-items:center;justify-content:space-between;font-size:18px;font-weight:600;margin-bottom:18px}
+.dialog p {font-size:14px;color:#536876;line-height:1.85;margin-bottom:18px}
+.dialog h3 {font-size:15px;margin-bottom:6px}
+.searchbox {display:flex;align-items:center;gap:10px;background:#f3f7f7;border-radius:9px;padding:12px;color:#59837c;margin-bottom:16px}
+.searchbox input {flex:1;outline:0;color:#1c323e}
+.result {width:100%;gap:10px;justify-content:flex-start;border-radius:8px;padding:12px 10px;text-align:left;overflow-wrap:anywhere}
+.result svg {color:#63827f}
+.result svg:last-child {margin-left:auto}
+.group {display:block;margin:15px 10px 6px}
+.service {display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:16px 3px;font-size:14px}
+.service small {margin-right:auto}
+.link {gap:6px;margin:16px auto 0;font-size:13px}
+.toast {position:fixed;bottom:26px;left:50%;transform:translateX(-50%);border-radius:12px;background:#25403e;color:#fff;padding:14px 20px;z-index:30;gap:14px}

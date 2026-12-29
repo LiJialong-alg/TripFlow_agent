@@ -1,0 +1,90 @@
+/* 笔记本上缩短装饰区域，保留对话和常用场景的操作空间。 */
+@media(min-height:841px) and (max-height:980px) and (min-width:901px) {
+  .hero {height:26vh}
+  .sectionTitle {margin:30px 0 14px}
+  .examples {margin:25px 0 5px}
+  .questions button {padding-block:11px}
+  .welcomeFoot {padding:15px 8px 12px}
+}
+@media(max-height:840px) and (min-width:701px) {
+  header {height:56px}
+  .hero {height:clamp(178px,27vh,224px)}
+  .art {height:96%;bottom:-23px}
+  .welcome {padding-bottom:28px}
+  h1 {font-size:34px;margin-block:9px}
+  .welcome p {font-size:14px}
+  .composer {padding:16px 18px 13px 21px}
+  textarea {min-height:51px;margin-bottom:6px}
+  .sectionTitle {margin:26px 0 13px}
+  .examples {margin:21px 0 5px}
+  .scenario {padding:12px 15px 14px}
+  .picture {width:45px;height:39px;margin-bottom:6px}
+  .questions button {padding-block:10px}
+  .welcomeFoot {padding-block:17px 10px}
+}
+@media(max-width:1120px) {
+  .wrap {width:calc(100% - 76px)}
+  .welcome p {font-size:14px;max-width:310px;text-wrap:balance}
+  .art {width:70%;right:-2%;mask-image:linear-gradient(to right,transparent 22%,#000 50%,#000 91%,transparent)}
+  .scenarios {gap:11px}
+  .scenario {padding-inline:13px}
+  .scenario span {font-size:12px}
+}
+@media(max-height:750px) and (min-width:901px) {
+  .hero {height:178px}
+  .sectionTitle {margin:21px 0 11px}
+  .examples {margin:16px 0 4px}
+  .questions button {padding-block:9px}
+}
+@media(max-width:900px) {
+  .desktop {display:none}
+  aside {position:fixed;inset:0 auto 0 0;width:255px;z-index:21;transform:translateX(-101%);transition:transform .22s}
+  .drawer aside {transform:translateX(0)}
+  header {padding:0 18px}
+  .wrap {width:calc(100% - 58px)}
+  .hero {height:215px}
+  .welcome {padding-bottom:30px}
+}
+@media(max-width:700px) {
+  .wrap {width:calc(100% - 38px)}
+  header {height:55px;gap:9px;padding:0 11px}
+  .crumb,header .chev,header .vline:first-of-type,.keyhint {display:none}
+  .pageTitle {max-width:52%}
+  .hero {height:201px}
+  .welcome {padding-bottom:24px}
+  h1 {font-size:clamp(23px,5.6vw,31px);margin:10px 0;letter-spacing:-.8px}
+  .welcome p {font-size:13px;width:55%;line-height:1.75}
+  .eyebrow {font-size:11px;letter-spacing:1.6px}
+  .art {width:88%;height:73%;right:-5%;bottom:-12px;mask-image:linear-gradient(90deg,transparent 35%,#000 65%,#000 94%,transparent)}
+  .composer {padding:15px;border-radius:17px}
+  textarea {font-size:15px;min-height:65px;margin-bottom:8px}
+  .tools {gap:10px}
+  .routing {height:32px;font-size:12px}
+  .submit {width:36px;height:36px;border-radius:11px}
+  .sectionTitle {margin:27px 0 12px;font-size:15px}
+  .scenarios {grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .scenario {padding:12px 13px}
+  .picture {width:39px;height:34px;margin-bottom:6px}
+  .scenario b {font-size:14px}
+  .scenario span {margin-top:4px;font-size:12px}
+  .examples {margin:21px 0 6px}
+  .questions button {padding-block:11px;gap:9px;line-height:1.5;font-size:13px}
+  .foot {padding:13px 8px;font-size:11px}
+  .messages {padding-top:20px}
+  .answer,.userText {font-size:14px}
+  .dialog {padding:17px}
+}
+@media(max-width:485px) {
+  .hero {height:178px}
+  .art {width:80%;height:75%;right:-5%;bottom:-9px;mask-image:linear-gradient(90deg,transparent 38%,#000 65%,#000 92%,transparent)}
+  .welcome {padding-bottom:24px}
+  .welcome p {font-size:12px;width:66%}
+  .eyebrow {font-size:10px}
+  h1 {font-size:23px}
+}
+@media(max-width:360px) {
+  .wrap {width:calc(100% - 28px)}
+  .scenario span {font-size:11px}
+  h1 {font-size:21px}
+  .art {width:77%;right:-4%}
+}

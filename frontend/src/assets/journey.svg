@@ -1,0 +1,120 @@
+<svg width="790" height="300" viewBox="0 0 790 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".6" stop-color="#e0f6f4"/><stop offset="1" stop-color="#d1eee8"/>
+    </linearGradient>
+    <linearGradient id="out"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".43" stop-color="#fff"/><stop offset=".87" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="fade"><path fill="url(#out)" d="M0 0h790v300H0z"/></mask>
+    <linearGradient id="river" x2="0" y2="1"><stop stop-color="#b6e9df"/><stop offset="1" stop-color="#f2fbfa"/></linearGradient>
+    <linearGradient id="glass" x2=".5" y2="1"><stop stop-color="#a0dcd3"/><stop offset="1" stop-color="#59b0a6"/></linearGradient>
+    <linearGradient id="tower"><stop stop-color="#dff5ef"/><stop offset=".36" stop-color="#98d7ce"/><stop offset=".4" stop-color="#5db9b1"/><stop offset="1" stop-color="#a3e3d7"/></linearGradient>
+    <linearGradient id="train" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#faffff"/><stop offset=".7" stop-color="#cbe5e6"/><stop offset="1" stop-color="#83b7b9"/></linearGradient>
+    <linearGradient id="wind"><stop stop-color="#265e68"/><stop offset="1" stop-color="#123f4c"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffc181"/><stop offset="1" stop-color="#ffe8c6"/></linearGradient>
+    <linearGradient id="wing" x2=".65" y2="1"><stop stop-color="#22b8a6"/><stop offset="1" stop-color="#006960"/></linearGradient>
+    <pattern id="win" width="6" height="5" patternUnits="userSpaceOnUse"><path d="M1 1h3" stroke="#fff" opacity=".52" stroke-width="1.4"/></pattern>
+    <pattern id="stripes" width="5" height="4" patternUnits="userSpaceOnUse"><path d="M1 0v5" stroke="#defffc" stroke-width="1.6" opacity=".65"/></pattern>
+    <pattern id="seats" width="11" height="9" patternUnits="userSpaceOnUse"><rect x="1" y="0" width="8" height="6" rx="1.4" fill="#215564"/></pattern>
+    <g id="block">
+      <path d="M0 90V6l17-6 10 5v85Z" fill="url(#glass)"/>
+      <path d="m0 6 17-6v90H0" fill="#bde7de"/><path d="M0 6h17v84H0z" fill="url(#win)"/>
+      <path d="M19 7h7v83h-7z" fill="url(#stripes)"/>
+    </g>
+    <g id="trees">
+      <path d="M0 40 10 13l6 11L25 3l7 15L39 0l12 31 9-20 13 29Z" fill="#59ab99"/>
+      <path d="m8 40 11-18 8 9 8-15 8 10 9-7 10 11 6-13 8 23Z" fill="#228877"/>
+    </g>
+  </defs>
+  <g mask="url(#fade)">
+    <path d="M0 0h790v300H0z" fill="url(#sky)"/>
+    <circle cx="460" cy="137" r="49" fill="url(#sun)"/>
+    <path fill="white" opacity=".87" d="M304 98h104c-2-8-17-10-25-7-1-8-8-11-17-10-8-22-40-11-40 7-10-3-18 2-22 10M540 108h129c-6-5-15-10-30-8-6-12-17-12-24-10-9-22-40-19-45 5-16-5-24 3-30 13M416 151h89q-8-10-23-8-13-17-27 0-25-5-39 8"/>
+    <path d="M49 201 128 177 177 182 222 169 248 171 301 142 330 145 344 134 382 154 401 153 440 175 493 165 527 191 630 122 690 120 741 77 790 79V230H0" fill="#cceae6"/>
+    <path d="m10 223 59-22 115-15 39 6 25-12 23 2 18-13 56-7 40 27 30-7 28 10 50-29 21-1 54 27 74-28 34 3 19-12 34-3 65-31v120H0" fill="#a7ddd4"/>
+    <path d="M222 226q48-23 82-23c62-36 81-5 123 0 106 11 209-45 270-24v52Z" fill="#79c2b3"/>
+    <!-- 远处的浦东天际线 -->
+    <g opacity=".62" fill="#79bfb8">
+      <path d="M374 224v-42h20v-25h11v22h15v-40h14v15h8v36h18v-26h6v-35h14v28h10v-41h19v47h8v-16h34v-28h12v76h49v-44h12v-34h22v50h12v-32h20v-26h20v40h21v75z"/>
+      <path d="M400 234v-47h24v-36h8v45h10v-12h16v-19h26v-32h19v42h14v-12h17v-13h19v48h13v-80h9v50h53v-26h34v73z" fill="url(#win)"/>
+    </g>
+    <use href="#block" transform="translate(415 191) scale(.65 .48)"/>
+    <use href="#block" transform="translate(440 170) scale(.92 .76)"/>
+    <use href="#block" transform="translate(464 191) scale(.68 .46)"/>
+    <use href="#block" transform="translate(487 151) scale(.7 1)"/>
+    <use href="#block" transform="translate(652 140) scale(1.1 1.12)"/>
+    <use href="#block" transform="translate(690 165) scale(1 .95)"/>
+    <!-- 东方明珠 -->
+    <g transform="translate(533 27)">
+      <path d="M0 7v106" stroke="#509e9b" stroke-width="1.6"/>
+      <path d="M-2 40h4l1 38h-6Z" fill="#549d9f"/><path d="M-1 16h2v6h-2zm0 12h2v4h-2z" fill="#ec997d"/>
+      <path d="M-6 84h12v114H-6Z" fill="url(#tower)"/>
+      <path d="M-4 93v91M3 95v90M0 91v92" stroke="#4a9e99" stroke-width="1.8"/>
+      <path d="m-22 209 21-54 21 54M0 156v53" fill="none" stroke="#53a59f" stroke-width="5"/>
+      <circle cy="48" r="4.5" fill="url(#tower)"/><circle cy="86" r="13" fill="url(#tower)"/>
+      <path d="M-13 85h26M-11 90h22" stroke="#438682" stroke-width="2"/>
+      <circle cy="155" r="19" fill="url(#tower)"/>
+      <path d="M-18 150h36M-19 155h38M-17 161h34" stroke="#398983" stroke-width="2.6"/>
+      <path d="M-7 113H7M-7 119H7M-7 125H7" stroke="#e9faf8" stroke-width="2"/>
+    </g>
+    <path d="M559 226V114l10-7 12 7v112" fill="#60b6ad"/>
+    <path fill="#bbefe7" d="M560 120h10v110h-10z"/><path d="M560 117h21v107h-21z" fill="url(#stripes)"/>
+    <path d="M586 222V96l13-8 11 3v130Z" fill="#79c5bd"/>
+    <path d="m586 96 13-8v134h-13" fill="url(#tower)"/><path d="M587 98h20v120h-20z" fill="url(#win)"/>
+    <path d="M611 225Q627 151 618 55l17-6q23 76 18 174" fill="url(#glass)"/>
+    <path d="M618 55q13 87 0 170h-10q15-84 10-170" fill="#c0eee5"/>
+    <path d="m618 55 17-6q-17 60 15 155-33-77-32-149" fill="#a1e4d9"/>
+    <path d="M635 51q19 83 15 172M624 56q6 113 22 169M619 55l16-6" stroke="#e4fffa" stroke-width="2" fill="none"/>
+    <use href="#block" transform="translate(476 200) scale(1.3 .5)"/>
+    <use href="#block" transform="translate(550 174) scale(.9 .8)"/>
+    <use href="#block" transform="translate(580 188) scale(1.3 .6)"/>
+    <use href="#block" transform="translate(655 175) scale(1.5 .8)"/>
+    <path d="M0 228h790v72H0z" fill="url(#river)"/>
+    <path d="M510 228h156l-33 44h-64l-33-20Z" fill="#8fcfca" opacity=".33"/>
+    <path d="M128 239h144m89-3h142m-31 9h150m-101 8h46m18 0h59m-260 3h62m113 11h45m-261 20h136m111-5h79m-399-7h125" stroke="#fff" opacity=".87" stroke-width="2"/>
+    <path d="M0 237Q127 181 194 213c78-21 110-48 170-11l51 28H0" fill="#7fcab9"/>
+    <g opacity=".8">
+      <use href="#trees" transform="translate(200 194) scale(1.2 .95)"/>
+      <use href="#trees" transform="translate(276 176) scale(1.1 1.45)"/>
+      <use href="#trees" transform="translate(343 203) scale(1 .8)"/>
+    </g>
+    <path d="M0 206q120-36 197 13 35-3 54-11 53 23 88 33H0Z" fill="#429e89"/>
+    <!-- 桥面、墩柱和动车的窗带 -->
+    <g transform="translate(0 15) rotate(-3.5 420 230)">
+      <path d="M80 247h710v14H80" fill="#5a9a98"/>
+      <path d="M80 251h710" stroke="#ecfffa" stroke-width="5"/>
+      <path d="M80 261h710" stroke="#307c75" stroke-width="3"/>
+      <path d="M130 262h69l-18 10v55h-33v-55zm185 0h60l-16 10v55h-28v-55zm166 0h52l-14 10v55h-24v-55zm153 0h52l-14 10v55h-24v-55z" fill="#88c2b7"/>
+      <path d="M321 263h48l-13 9h-23zm166 0h40l-10 9h-20zm153 0h40l-10 9h-20Z" fill="#438f8c"/>
+      <path d="M310 248h480v-8H327Z" fill="#275c60"/>
+      <path d="M790 199H440c-23 0-39 3-64 11l-64 22c-22 7-22 12 2 13h476" fill="url(#train)"/>
+      <path d="M298 239q20-6 47-7c32-1 51-11 77-11h368v4H429c-24 0-45 10-78 10-30 0-42 3-53 4" fill="#08937e"/>
+      <path d="m344 222 32-12q25-8 45-8l-18 12z" fill="url(#wind)"/>
+      <path d="M362 217q17-9 42-13l-7 5Z" fill="#8fcbcf"/>
+      <path d="M313 234l15-4" stroke="#f2ae60" stroke-width="3" stroke-linecap="round"/>
+      <path d="M470 207h320v11H470z" fill="#144d58"/>
+      <path d="M471 207h319v9H471z" fill="url(#seats)"/>
+      <g stroke="#87aeae" fill="#f6ffff"><rect x="439" y="205" width="15" height="32" rx="3"/>
+      <rect x="583" y="205" width="15" height="32" rx="3"/><rect x="615" y="205" width="15" height="32" rx="3"/>
+      <rect x="744" y="205" width="15" height="32" rx="3"/></g>
+      <path d="M443 208h7v10h-7zm144 0h7v10h-7zm32 0h7v10h-7zm129 0h7v10h-7zM603 200h7v43h-7zm163 0h7v43h-7z" fill="#427980"/>
+      <path d="M375 238h415" stroke="#649fa2" stroke-width="1.5"/>
+      <path d="m421 209 8-3-5 7-1-3Z" fill="#008778"/>
+    </g>
+    <path d="M115 310c55-33 97-39 141-34 35-27 82-6 111 3l66 23H120" fill="#7ac7ad"/>
+    <path d="M154 315q157-69 256 0" fill="#33937e"/>
+    <use href="#trees" transform="translate(661 247) scale(1.6 1.4)"/>
+    <use href="#trees" transform="translate(605 266) scale(1.2 1)"/>
+  </g>
+  <!-- 飞机航迹与机翼 -->
+  <path d="M132 90C204 121 327 30 335 75c6 37-127 33-46-4 26-12 54-16 80-16" stroke="#63bcac" stroke-width="1.7" stroke-dasharray="4 6" stroke-linecap="round" fill="none"/>
+  <g transform="translate(370 49) rotate(-17) scale(1.1)">
+    <path d="M40 0 12-27l9-1L65-3Z" fill="url(#wing)"/>
+    <path d="m58-3 33-2c18-1 23 8 11 10L26 9 7 5 0-14h7l12 10z" fill="url(#wing)"/>
+    <path d="M16 2 91-4q14-1 16 5L28 6Z" fill="#38af9b"/>
+    <path d="M49 2 25 31l11-1L77 1" fill="url(#wing)"/>
+    <path d="M21 4 3 13h8l21-8" fill="#0c8278"/>
+    <path d="M31 0h55" stroke="#e1fff9" stroke-dasharray="1.6 3" stroke-width="2"/>
+    <path d="m92-3 9 1 2 2-10-1Z" fill="#eefafa"/>
+    <path d="M56 17h9a3 3 0 0 0 0-6h-4" fill="#098376"/>
+  </g>
+</svg>
